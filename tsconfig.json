@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "preserve",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "allowJs": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@trueviewtrade/shared": ["./packages/shared/src/index.ts"],
+      "@trueviewtrade/shared/*": ["./packages/shared/src/*"],
+      "@trueviewtrade/ui": ["./packages/ui/src/index.ts"],
+      "@trueviewtrade/ui/*": ["./packages/ui/src/*"],
+      "@trueviewtrade/api-client": ["packages/apiclient/src/index.ts"],
+      "@trueviewtrade/api-client/*": ["packages/apiclient/src/*"]
+    }
+  },
+    "files": [],
+    "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/ui" },
+    { "path": "./packages/api-client" }
+  ],
+  "exclude": ["node_modules", "dist", "build", ".next"]
+}
